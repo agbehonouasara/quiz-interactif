@@ -1,9 +1,9 @@
 """Module du quizz """
 
-from utils import lire_json, demander_entier
 import sys
-import select
-import signal
+import time
+
+from utils import lire_json
 
 __author__ = "agbeho_s"
 
@@ -93,14 +93,56 @@ def affich_resm(bonnes, total):
     return note
 
 
-def lire_reponse_avec_sec(secondes=20):
-    """timer"""
-    print(f"Tu as {secondes} sec pour répondre !")
+def _lire_console_windows(secondes):
+    """Lit les touches sans bloquer en attendant la touche Entrée."""
+    import msvcrt
 
-    sys.stdout.write("Ta réponse : ")
-    sys.stdout.flush()
+    fin = time.monotonic() + secondes
+    saisie = []
+    while True:
+        reste = fin - time.monotonic()
+        if reste <= 0:
+            return None
+        if not msvcrt.kbhit():
+            time.sleep(min(0.02, reste))
+            continue
+
+        touche = msvcrt.getwch()
+        if touche in ("\x00", "\xe0"):
+            msvcrt.getwch()  # Deuxième code des touches spéciales.
+        elif touche in ("\r", "\n"):
+            return "".join(saisie).strip()
+        elif touche == "\x03":
+            raise KeyboardInterrupt
+        elif touche == "\b":
+            if saisie:
+                saisie.pop()
+                print("\b \b", end="", flush=True)
+        elif touche.isprintable():
+            saisie.append(touche)
+            print(touche, end="", flush=True)
+
+
+def lire_reponse_avec_sec(secondes=10):
+    """Renvoie la réponse validée ou None à l'expiration du délai."""
+    print(f"Tu as {secondes} sec pour répondre !")
+    print("Ta réponse : ", end="", flush=True)
+    if sys.platform == "win32":
+        if not sys.stdin.isatty():
+            return input().strip()
+        reponse = _lire_console_windows(secondes)
+        print()
+        return reponse
+
+    import select
+
     pret, _, _ = select.select([sys.stdin], [], [], secondes)
     if pret:
-        return sys.stdin.readline().strip()
-    print("\nTemps écoulé !")
+        return input().strip()
+    if sys.stdin.isatty():
+        import termios
+
+        # Évite de reporter une réponse inachevée sur la question suivante.
+        termios.tcflush(sys.stdin, termios.TCIFLUSH)
+    print()
     return None
