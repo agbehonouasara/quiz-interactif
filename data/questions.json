@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "theme": "Python",
+    "question": "Quelle est la sortie de print(type(3)) ?",
+    "options": [
+      "<class 'int'>",
+      "<class 'str'>",
+      "<class 'float'>",
+      "<class 'bool'>"
+    ],
+    "reponse": "<class 'int'>"
+  },
+  {
+    "id": 2,
+    "theme": "Python",
+    "question": "Quel mot-clé permet de définir une fonction en Python ?",
+    "options": [
+      "func",
+      "def",
+      "function",
+      "lambda"
+    ],
+    "reponse": "def"
+  },
+  {
+    "id": 3,
+    "theme": "Python",
+    "question": "Quel est le résultat de len('Python') ?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "reponse": "6"
+  },
+  {
+    "id": 4,
+    "theme": "Python",
+    "question": "Quelle structure de données est modifiable ?",
+    "options": [
+      "tuple",
+      "str",
+      "list",
+      "frozenset"
+    ],
+    "reponse": "list"
+  },
+  {
+    "id": 5,
+    "theme": "Python",
+    "question": "Quel opérateur permet de tester l'égalité de deux valeurs ?",
+    "options": [
+      "=",
+      "==",
+      "!=",
+      ":="
+    ],
+    "reponse": "=="
+  },
+  {
+    "id": 6,
+    "theme": "Python",
+    "question": "Quelle est la sortie de print(2 ** 3) ?",
+    "options": [
+      "6",
+      "8",
+      "9",
+      "5"
+    ],
+    "reponse": "8"
+  },
+  {
+    "id": 7,
+    "theme": "Python",
+    "question": "Quelle méthode ajoute un élément à la fin d'une liste ?",
+    "options": [
+      "add()",
+      "insert_end()",
+      "append()",
+      "push()"
+    ],
+    "reponse": "append()"
+  },
+  {
+    "id": 8,
+    "theme": "Python",
+    "question": "Quel bloc permet de gérer une exception ?",
+    "options": [
+      "catch/throw",
+      "try/except",
+      "if/error",
+      "do/rescue"
+    ],
+    "reponse": "try/except"
+  },
+  {
+    "id": 9,
+    "theme": "Python",
+    "question": "Quelle valeur représente l'absence de valeur en Python ?",
+    "options": [
+      "null",
+      "undefined",
+      "None",
+      "void"
+    ],
+    "reponse": "None"
+  },
+  {
+    "id": 10,
+    "theme": "Python",
+    "question": "Quelle fonction convertit une chaîne en entier lorsque c'est possible ?",
+    "options": [
+      "str()",
+      "int()",
+      "floatstr()",
+      "chr()"
+    ],
+    "reponse": "int()"
+  },
+  {
+    "id": 11,
+    "theme": "Bash",
+    "question": "Quelle commande affiche le répertoire courant ?",
+    "options": [
+      "ls",
+      "pwd",
+      "cd",
+      "where"
+    ],
+    "reponse": "pwd"
+  },
+  {
+    "id": 12,
+    "theme": "Bash",
+    "question": "Quelle commande liste les fichiers d'un répertoire ?",
+    "options": [
+      "show",
+      "dirlist",
+      "ls",
+      "files"
+    ],
+    "reponse": "ls"
+  },
+  {
+    "id": 13,
+    "theme": "Bash",
+    "question": "Comment affecte-t-on la valeur bonjour à une variable nommée message ?",
+    "options": [
+      "message = bonjour",
+      "set message bonjour",
+      "message=bonjour",
+      "$message=bonjour"
+    ],
+    "reponse": "message=bonjour"
+  },
+  {
+    "id": 14,
+    "theme": "Bash",
+    "question": "Quel symbole permet de lire la valeur d'une variable appelée nom ?",
+    "options": [
+      "&nom",
+      "$nom",
+      "%nom",
+      "@nom"
+    ],
+    "reponse": "$nom"
+  },
+  {
+    "id": 15,
+    "theme": "Bash",
+    "question": "Quelle commande change de répertoire ?",
+    "options": [
+      "pwd",
+      "mv",
+      "cd",
+      "touch"
+    ],
+    "reponse": "cd"
+  },
+  {
+    "id": 16,
+    "theme": "Bash",
+    "question": "Quelle commande affiche le contenu d'un fichier texte dans le terminal ?",
+    "options": [
+      "cat",
+      "mkdir",
+      "chmod",
+      "grepdir"
+    ],
+    "reponse": "cat"
+  },
+  {
+    "id": 17,
+    "theme": "Bash",
+    "question": "Quel opérateur redirige la sortie standard vers un fichier en l'écrasant ?",
+    "options": [
+      ">>",
+      ">",
+      "<",
+      "|"
+    ],
+    "reponse": ">"
+  },
+  {
+    "id": 18,
+    "theme": "Bash",
+    "question": "Quel symbole transmet la sortie d'une commande à l'entrée d'une autre ?",
+    "options": [
+      ";",
+      "|",
+      ">",
+      "&"
+    ],
+    "reponse": "|"
+  },
+  {
+    "id": 19,
+    "theme": "Bash",
+    "question": "Quelle commande rend généralement un script exécutable ?",
+    "options": [
+      "chmod +x script.sh",
+      "run script.sh",
+      "exec-permission script.sh",
+      "bash --enable script.sh"
+    ],
+    "reponse": "chmod +x script.sh"
+  },
+  {
+    "id": 20,
+    "theme": "Bash",
+    "question": "Quelle variable spéciale contient le code de retour de la dernière commande ?",
+    "options": [
+      "$!",
+      "$#",
+      "$?",
+      "$@"
+    ],
+    "reponse": "$?"
+  },
+  {
+    "id": 21,
+    "theme": "Python - Bash",
+    "question": "Quel module Python permet de lancer des commandes système de manière flexible ?",
+    "options": [
+      "oscmd",
+      "subprocess",
+      "terminal",
+      "sysrun"
+    ],
+    "reponse": "subprocess"
+  },
+  {
+    "id": 22,
+    "theme": "Python - Bash",
+    "question": "Quelle fonction permet d'exécuter une commande shell depuis Python avec subprocess ?",
+    "options": [
+      "subprocess.run()",
+      "subprocess.shell()",
+      "os.execute_shell()",
+      "bash.run()"
+    ],
+    "reponse": "subprocess.run()"
+  },
+  {
+    "id": 23,
+    "theme": "Python - Bash",
+    "question": "Comment récupérer la sortie standard d'une commande avec subprocess.run() ?",
+    "options": [
+      "stdout=subprocess.PIPE",
+      "output=True",
+      "capture=True",
+      "read_stdout=True"
+    ],
+    "reponse": "stdout=subprocess.PIPE"
+  },
+  {
+    "id": 24,
+    "theme": "Python - Bash",
+    "question": "Quel est l'avantage de passer une liste d'arguments à subprocess.run() avec shell=False ?",
+    "options": [
+      "La commande est toujours plus rapide",
+      "Cela évite généralement l'interprétation par un shell",
+      "Cela transforme Bash en Python",
+      "Cela ignore les erreurs"
+    ],
+    "reponse": "Cela évite généralement l'interprétation par un shell"
+  },
+  {
+    "id": 25,
+    "theme": "Python - Bash",
+    "question": "Quel fichier permet généralement d'indiquer l'interpréteur d'un script Bash ?",
+    "options": [
+      "requirements.txt",
+      "pyproject.toml",
+      "La première ligne avec #!/bin/bash",
+      "setup.py"
+    ],
+    "reponse": "La première ligne avec #!/bin/bash"
+  },
+  {
+    "id": 26,
+    "theme": "Python - Bash",
+    "question": "Comment lancer un script Python nommé analyse.py depuis Bash avec l'interpréteur Python 3 ?",
+    "options": [
+      "bash analyse.py",
+      "python3 analyse.py",
+      "run-python analyse.py",
+      "exec .py analyse.py"
+    ],
+    "reponse": "python3 analyse.py"
+  },
+  {
+    "id": 27,
+    "theme": "Python - Bash",
+    "question": "Dans un script Python, quel module facilite la lecture des arguments de ligne de commande ?",
+    "options": [
+      "argparse",
+      "bashargs",
+      "cmdlinepy",
+      "terminal"
+    ],
+    "reponse": "argparse"
+  },
+  {
+    "id": 28,
+    "theme": "Python - Bash",
+    "question": "Dans Bash, quelle syntaxe permet de stocker la sortie d'une commande dans une variable ?",
+    "options": [
+      "result = (commande)",
+      "result=$(commande)",
+      "result=>commande",
+      "result: commande"
+    ],
+    "reponse": "result=$(commande)"
+  },
+  {
+    "id": 29,
+    "theme": "Python - Bash",
+    "question": "Quel paramètre de subprocess.run() demande à Python de lever une exception si la commande renvoie un code non nul ?",
+    "options": [
+      "check=True",
+      "raise_error=True",
+      "fail=True",
+      "exception=1"
+    ],
+    "reponse": "check=True"
+  },
+  {
+    "id": 30,
+    "theme": "Python - Bash",
+    "question": "Quelle commande Bash permet de chaîner deux commandes en lançant la seconde seulement si la première réussit ?",
+    "options": [
+      "commande1 || commande2",
+      "commande1 && commande2",
+      "commande1 ;& commande2",
+      "commande1 |& commande2"
+    ],
+    "reponse": "commande1 && commande2"
+  }
+]
